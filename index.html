@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RATOMBO! - Electronics NCV L2</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <header>
+    <h1>Electronic NCV Level 2</h1>
+  </header>
+
+  <main id="main-content"><h2>Loading...</h2></main>
+
+  <nav class="bottom-nav" aria-label="Main navigation">
+    <button class="nav-item active" data-page="home" aria-label="Home">
+      <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-6v-7h-4v7H4a1 1 0 0 1-1-1z"/></svg>
+      <span>Home</span>
+    </button>
+    <button class="nav-item" data-page="quiz" aria-label="Quiz">
+      <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 9a2.7 2.7 0 1 1 4.7 1.8c-1.1 1.1-2.2 1.4-2.2 3.2M12 18h.01"/><circle cx="12" cy="12" r="9"/></svg>
+      <span>Quiz</span>
+    </button>
+    <button class="nav-item" data-page="papers" aria-label="Papers">
+      <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h8l5 5v13H7zM15 3v5h5M4 7v14h3M10 12h7M10 16h7"/></svg>
+      <span>Papers</span>
+    </button>
+    <button class="nav-item" data-page="progress" aria-label="Progress">
+      <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5M4 19h17M8 15l4-4 3 2 5-6"/><path d="M16 7h4v4"/></svg>
+      <span>Progress</span>
+    </button>
+  </nav>
+</div>
+
+<script src="script.js"></script>
+<script src="scope.js"></script>
+<script src="scope-additions.js"></script>
+
+</body>
+</html>
